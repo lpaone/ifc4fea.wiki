@@ -1,0 +1,54 @@
+Clonare i due repository di opencascade e pythonocc
+
+git clone https://github.com/tpaviot/oce.git
+git clone https://github.com/tpaviot/pythonocc-core.git
+
+Installare una dispendenza 
+sudo apt-get install libfreetype6-dev
+
+Compilazione di Open Cascade Community Edition
+----------------------------------------------
+
+compilare oce creando la directory di build all'interno del repository
+
+mkdir build
+cd build
+
+e da dentro lanciare 
+
+cmake ..
+
+Questo creerà i file da compilare e linkare. Tornare nella repository
+e lanciare quindi
+
+make
+
+e dopo molta pazienza con i privilegi da amministatore
+
+sudo make install/strip
+
+Compilazione di PythonOCC
+-------------------------
+
+Installare SWIG altrimenti mancano delle dipendenze con
+
+sudo apt-get install swig
+
+Andare dove il repository di PythonOCC, creare la cartella di build e da dentro
+la cartella lanciare la creazione
+
+mkdir cmake-build
+cd cmake-build/
+
+lanciare il 
+
+cmake ..
+
+make
+
+make install
+
+
+
+
+
