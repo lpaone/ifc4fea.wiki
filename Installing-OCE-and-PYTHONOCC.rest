@@ -1,9 +1,12 @@
-Clonare i due repository di opencascade e pythonocc
+Clonare i due repository di Open Cascade Community Edition ed pythonocc
 
-git clone https://github.com/tpaviot/oce.git
-git clone https://github.com/tpaviot/pythonocc-core.git
+.. code-block::
+
+    $ git clone https://github.com/tpaviot/oce.git
+    $ git clone https://github.com/tpaviot/pythonocc-core.git
 
 Installare una dispendenza 
+
 sudo apt-get install libfreetype6-dev
 
 Compilazione di Open Cascade Community Edition
